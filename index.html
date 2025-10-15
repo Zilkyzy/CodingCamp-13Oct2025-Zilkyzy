@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List Web Application</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>To-Do List Web Application</h1>
+            <!-- Tombol toggle light/dark mode -->
+            <button id="themeToggle" class="theme-toggle">
+                <span class="theme-icon">🌙</span>
+            </button>
+        </header>
+
+        <!-- Bagian untuk menambah tugas baru -->
+        <div class="todo-form">
+            <h2>Tambah Tugas Baru</h2>
+            <form id="todoForm">
+                <div class="input-group">
+                    <input type="text" id="todoInput" placeholder="Masukkan tugas Anda...">
+                    <input type="date" id="todoDate">
+                    <button type="submit">Tambah</button>
+                </div>
+                <div id="errorMessage" class="error-message"></div>
+            </form>
+        </div>
+
+        <!-- Bagian filter tugas -->
+        <div class="filter-section">
+            <h2>Filter Tugas</h2>
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">Semua</button>
+                <button class="filter-btn" data-filter="pending">Belum Selesai</button>
+                <button class="filter-btn" data-filter="completed">Selesai</button>
+                <button class="filter-btn" data-filter="today">Hari Ini</button>
+                <button class="filter-btn" data-filter="upcoming">Mendatang</button>
+            </div>
+        </div>
+
+        <!-- Daftar tugas ditampilkan di sini -->
+        <div class="todo-list">
+            <h2>Daftar Tugas</h2>
+            <div id="todoItems" class="todo-items">
+                <!-- Item tugas akan muncul di bagian ini -->
+            </div>
+            <div id="emptyMessage" class="empty-message">
+                Tidak ada tugas
+            </div>
+        </div>
+    </div>
+
+    <!-- File JavaScript -->
+    <script src="js/script.js"></script>
+</body>
+</html>
